@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlos D. Juarez Santiago | Especialista en Fauna Silvestre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a3a3a 0%, #2d5a27 100%);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-img {
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl text-green-800">
+                    CDJS <span class="font-light text-gray-500">2026</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="hover:text-green-700 px-3 py-2 font-medium">Inicio</a>
+                        <a href="#experiencia" class="hover:text-green-700 px-3 py-2 font-medium">Experiencia</a>
+                        <a href="#habilidades" class="hover:text-green-700 px-3 py-2 font-medium">Habilidades</a>
+                        <a href="#galeria" class="hover:text-green-700 px-3 py-2 font-medium">Galería</a>
+                        <a href="#contacto" class="bg-green-700 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-green-800 transition">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient min-h-screen flex items-center pt-16 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-2/3">
+                <span class="inline-block px-3 py-1 bg-green-500/20 rounded-full text-green-300 text-sm font-semibold mb-4">Especialista en Fauna Silvestre</span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Carlos Daniel Juarez Santiago</h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl">
+                    7+ años de experiencia en infraestructura crítica, especializado en mitigación de riesgos biológicos y cumplimiento ambiental en sectores aeroportuario, ferroviario y energético. Experto en monitoreo a gran escala y en convertir datos ecológicos en decisiones operativas para empresas privadas y dependencias gubernamentales.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#experiencia" class="bg-white text-green-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Ver Experiencia</a>
+                    <div class="flex items-center gap-4 ml-4">
+                        <a href="mailto:vdharius@gmail.com" class="text-white text-2xl hover:text-green-400"><i class="fas fa-envelope"></i></a>
+                        <a href="https://www.researchgate.net/profile/Carlos-Juarez-Santiago" target="_blank" class="text-white text-2xl hover:text-green-400"><i class="fas fa-microscope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/3 mt-12 md:mt-0 flex justify-center">
+                <div class="w-64 h-64 bg-green-800 rounded-full border-8 border-green-700/50 flex items-center justify-center overflow-hidden">
+                     <!-- Espacio para foto de perfil -->
+                     <img src="tu-foto.jpg" alt="Carlos Daniel Juarez Santiago" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resumen & Estadísticas -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-green-700 mb-2">+7</div>
+                    <div class="text-gray-600 uppercase text-sm tracking-widest">Años Experiencia</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-green-700 mb-2">1,000+</div>
+                    <div class="text-gray-600 uppercase text-sm tracking-widest">Cámaras Trampa</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-green-700 mb-2">2,000+</div>
+                    <div class="text-gray-600 uppercase text-sm tracking-widest">Reubicaciones</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-green-700 mb-2">20k+</div>
+                    <div class="text-gray-600 uppercase text-sm tracking-widest">Registros Naturalista</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia Laboral -->
+    <section id="experiencia" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-6xl font-bold mb-12 text-center text-gray-800">Trayectoria Profesional</h2>
+            
+            <div class="space-y-8">
+                <!-- Item 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2025 - 2026</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Aeropuerto Int. de Matamoros</h4>
+                        <p class="text-sm text-gray-500">Grupo Selome / MARINA</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Fauna Silvestre (Tamaulipas)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Diseñé y ejecuté el monitoreo sistemático de vertebrados en el polígono aeroportuario para la mitigación del riesgo fauna–aeronave y la continuidad operativa.</li>
+                            <li>Coordiné protocolos de ahuyentamiento y reubicación de fauna silvestre bajo normatividad ambiental federal.</li>
+                            <li>Elaboré reportes técnicos utilizados para la toma de decisiones operativas y administrativas del aeropuerto.</li>
+                            <li>Métricas: Registro de +100 especies de vertebrados; 0 accidentes fauna–aeronave durante el periodo de operación; +20 rescates y reubicaciones; ahuyentamiento controlado de +3,000 ejemplares de aves y mamíferos en áreas operativas.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2025</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Proyecto Tren Maya</h4>
+                        <p class="text-sm text-gray-500">AUMAR Services / TREN MAYA</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Fauna Silvestre (Peninsula de Yucatán)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Supervisé la operación y mantenimiento de +1,000 cámaras trampa, optimizando flujos de revisión y clasificación taxonómica.</li>
+                            <li>Lideré el monitoreo de mamíferos en pasos de fauna y evalué la efectividad de medidas de mitigación a lo largo del trazo ferroviario.</li>
+                            <li>Implementé procesos de automatización de análisis para el manejo de grandes volúmenes de datos audiovisuales.</li>
+                            <li>Métricas: +10,000 análisis de fotos y videos correspondientes a +120 especies, con reducción de tiempos de procesamiento mediante automatización de modelos de clasificación.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2024 - 2025</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Proyecto AIFCP</h4>
+                        <p class="text-sm text-gray-500">Ecosfera Consultoria / SEDENA</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Fauna Silvestre (Quintana Roo)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Gestioné programas de rescate y reubicación de fauna en zonas de construcción activa, evitando riesgos biológicos y retrasos de obra.</li>
+                            <li>Produje informes técnicos especializados para dependencias gubernamentales y cumplimiento de condicionantes ambientales.</li>
+                            <li>Coordiné trabajo de campo con registro fotográfico sistemático para respaldo técnico.</li>
+                            <li>Métricas: +2,000 reubicaciones de fauna; registro de +200 especies, muchas documentadas mediante fotografía técnica; 0 suspensiones de obra asociadas a manejo de fauna.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2024</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Complejos hoteleros Rivera Maya</h4>
+                        <p class="text-sm text-gray-500">Raptors</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Control de fauna (Quintana Roo)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Implementé control ecológico de aves mediante manejo y adiestramiento de aguilillas de Harris en complejos turísticos de alto flujo.</li>
+                            <li>Reubiqué fauna en conflicto dentro de infraestructura hotelera, priorizando bienestar animal y continuidad operativa.
+                            <li>Produje informes técnicos especializados para cumplimiento de condicionantes ambientales.
+                            <li>Métricas: Reubicación de +20 nidos de aves desde estructuras hoteleras a zonas seguras; reubicación de +5 mamíferos; ahuyentamiento de +2,000 ejemplares (zanates, palomas y gaviotas) sin impactos ambientales.
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2023 - 2024</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Parques Eólicos Istmo de Tehuantepec</h4>
+                        <p class="text-sm text-gray-500">Tecoatl Asesoria Ambiental</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Fauna Silvestre (Oaxaca)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Estructuré y analicé bases de datos ecológicas para evaluar el impacto de infraestructura eólica sobre la fauna silvestre.</li>
+                            <li>Ejecuté rescates, manejo y monitoreo de fauna bajo protocolos de alta precisión en entornos industriales.</li>
+                            <li>Proporcioné información técnica para decisiones ambientales y operativas del proyecto.</li>
+                            <li>Métricas: Registro de +100 especies de aves; identificación y atención de ~20 eventos de riesgo avifaunístico, contribuyendo a la reducción de incidentes potenciales con aerogeneradores.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2018 - 2020</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2">Jardin Botánico Chepilme</h4>
+                        <p class="text-sm text-gray-500">Universidad del Mar</p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Especialista en Fauna Silvestre (Oaxaca)</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Diseñé e impartí programas de educación ambiental y recorridos interpretativos para públicos diversos.</li>
+                            <li>Realicé seguimiento biológico de flora y monitoreo de fauna dentro del recinto universitario.</li>
+                            <li>Métricas: Ejecución de programas educativos y monitoreo biológico continuo durante 2 ciclos anuales completos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-green-700 font-bold">2018 - 2023</span>
+                        <h4 class="text-lg font-semibold text-gray-900 mt-2"> </h4>
+                        <p class="text-sm text-gray-500"> </p>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-3">Experiencia Técnica Complementaria</h3>
+                        <ul class="text-gray-600 space-y-2 list-disc ml-4">
+                            <li>Participé en muestreos y monitoreos multigrupo (anfibios, reptiles, aves y mamíferos) en comunidades de Santa María Colotepec (feb-jul 2023) y Bajos de Coyula (mar 2022), colaborando con Biospecius y Consultoría GIAH.</li>
+                            <li>Ejecuté monitoreo de aves acuáticas y ribereñas en la laguna de Vainilla (dic 2021 - feb 2022) y en la desembocadura del río Copalita (nov 2021 - abr 2022), este último como proyecto de tesis de maestría, aplicando metodologías estandarizadas de muestreo.</li>
+                            <li>Realicé voluntariado en conservación de tortugas marinas en el campamento tortuguero Rancho Carisuva, Los Cabos, Baja California Sur (ago-sep 2021), participando en actividades de protección y manejo en playa.</li>
+                            <li>Desarrollé muestreos de aves como proyecto de tesis de licenciatura en el ADVC El Gavilán, San Francisco Cozoaltepec, Oaxaca (mar 2018 - abr 2019), generando información base para conservación local.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades y Fortalezas -->
+    <section id="competencias" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Habilidades -->
+                <div class="bg-green-50 p-8 rounded-3xl border border-green-100">
+                    <h2 class="text-2xl font-bold mb-6 text-green-900 flex items-center gap-3">
+                        <i class="fas fa-brain"></i> Habilidades
+                    </h2>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Monitoreo y manejo de fauna silvestre en infraestructura.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Mitigación de riesgo biológico (aviación, obra civil, energía).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Cumplimiento ambiental y condicionantes oficiales.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Análisis de datos ecológicos y gestión de bases extensas.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Operación de campo en entornos industriales.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle mt-1 text-green-600"></i>
+                            <span>Elaboración de reportes técnicos para toma de decisiones.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fortalezas -->
+                <div class="p-8">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800 flex items-center gap-3">
+                        <i class="fas fa-bolt"></i> Fortalezas
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="text-green-700 text-xl"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <h4 class="font-bold">Gestión Ambiental</h4>
+                                <p class="text-sm text-gray-600">Especialista en cumplimiento normativo y ejecución de proyectos en sectores de energía y transporte.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-green-700 text-xl"><i class="fas fa-mountain"></i></div>
+                            <div>
+                                <h4 class="font-bold">Operación de Campo</h4>
+                                <p class="text-sm text-gray-600">Uso experto de equipos especializados (cámaras trampa, telemetría, redes de niebla y manejo de fauna).</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-green-700 text-xl"><i class="fas fa-camera-retro"></i></div>
+                            <div>
+                                <h4 class="font-bold">Documentación Científica</h4>
+                                <p class="text-sm text-gray-600">Producción de material audiovisual de alta calidad (foto/video/audio) para registro técnico y divulgación.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-green-700 text-xl"><i class="fas fa-users"></i></div>
+                            <div>
+                                <h4 class="font-bold">Relaciones y Educación</h4>
+                                <p class="text-sm text-gray-600">Coordinación de grupos, atención a turismo de alto nivel y enlace con comunidades locales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Constancias y Participaciones -->
+    <section id="constancias" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-10 text-center text-gray-800">Constancias y Reconocimientos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Item 1 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-certificate"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Mar 2025</p>
+                        <h4 class="text-sm font-semibold">Técnicas de monitoreo de aves</h4>
+                        <p class="text-xs text-gray-500">REA consultores ambientales • Online</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-paw"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Feb 2025</p>
+                        <h4 class="text-sm font-semibold">Conservación e investigación en mamíferos</h4>
+                        <p class="text-xs text-gray-500">CIMA Consultores • Impacto y mitigación</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-binoculars"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Ene 2025</p>
+                        <h4 class="text-sm font-semibold">Monitoreo de fauna silvestre</h4>
+                        <p class="text-xs text-gray-500">SEEIA Consultores Ambientales • Online</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-flask"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Jun 2024</p>
+                        <h4 class="text-sm font-semibold">Contención química y física</h4>
+                        <p class="text-xs text-gray-500">Puestapunto • Online</p>
+                    </div>
+                </div>
+                <!-- Item 5 (Impartición) -->
+                <div class="bg-green-50 p-4 rounded-xl border border-green-200 flex items-center gap-4">
+                    <div class="text-green-700 bg-white p-3 rounded-lg"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Nov 2023</p>
+                        <h4 class="text-sm font-semibold font-bold">IMPARTICIÓN: Manejo de serpientes</h4>
+                        <p class="text-xs text-gray-500">Parque Eólico Arriaga • Chiapas</p>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-vial"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Nov 2023</p>
+                        <h4 class="text-sm font-semibold">Rescate y manipulación de serpientes</h4>
+                        <p class="text-xs text-gray-500">Tecoatl • Asesoría Ambiental</p>
+                    </div>
+                </div>
+                <!-- Item 7 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-microphone-alt"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Ene 2023</p>
+                        <h4 class="text-sm font-semibold">Charla: Avifauna invernal</h4>
+                        <p class="text-xs text-gray-500">Universidad de la Sierra Juárez</p>
+                    </div>
+                </div>
+                <!-- Item 8 -->
+                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4 hover:border-green-300 transition">
+                    <div class="text-green-700 bg-green-50 p-3 rounded-lg"><i class="fas fa-share-alt"></i></div>
+                    <div>
+                        <p class="text-xs text-green-700 font-bold">Jul 2020</p>
+                        <h4 class="text-sm font-semibold">Curso-Taller: Naturalista</h4>
+                        <p class="text-xs text-gray-500">Congreso Nacional Omniciencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades & Educación -->
+    <section id="habilidades" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Educación -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-green-700"></i> Formación
+                    </h2>
+                    <div class="border-l-2 border-green-200 pl-6 space-y-8">
+                        <div>
+                            <span class="text-sm font-bold text-green-700">2020 - 2022</span>
+                            <h4 class="text-xl font-bold">Maestría en Ciencias, Ecología Marina</h4>
+                            <p class="text-gray-600">Universidad del Mar - Puerto Ángel</p>
+                            <p class="text-sm text-gray-500 italic mt-1">En proceso de titulación • Enfoque en análisis de datos ecológicos.</p>
+                        </div>
+                        <div>
+                            <span class="text-sm font-bold text-green-700">2013 - 2018</span>
+                            <h4 class="text-xl font-bold">Licenciatura en Biología</h4>
+                            <p class="text-gray-600">Universidad del Mar - Puerto Escondido</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12 bg-green-50 p-6 rounded-xl border border-green-100">
+                        <h4 class="font-bold mb-4 uppercase text-xs tracking-widest text-green-800">Certificaciones Clave</h4>
+                        <div class="flex items-center gap-3">
+                            <div class="bg-green-700 text-white p-2 rounded">DC-3</div>
+                            <div>
+                                <p class="font-semibold text-sm">Manejo de Fauna Silvestre - STPS</p>
+                                <p class="text-xs text-gray-500">Expedida en 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                        <i class="fas fa-tools text-green-700"></i> Competencias
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-gray-50 rounded-lg">
+                            <h5 class="font-bold mb-2">Análisis de Datos</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-2 py-1 text-xs border rounded">R Studio</span>
+                                <span class="bg-white px-2 py-1 text-xs border rounded">Python</span>
+                                <span class="bg-white px-2 py-1 text-xs border rounded">Statistica</span>
+                                <span class="bg-white px-2 py-1 text-xs border rounded">PRIMER</span>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg">
+                            <h5 class="font-bold mb-2">GIS & Diseño</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white px-2 py-1 text-xs border rounded">QGIS</span>
+                                <span class="bg-white px-2 py-1 text-xs border rounded">Adobe Suite</span>
+                                <span class="bg-white px-2 py-1 text-xs border rounded">Office 365</span>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg">
+                            <h5 class="font-bold mb-2">Técnicas de Campo</h5>
+                            <ul class="text-xs space-y-1 text-gray-600">
+                                <li>• Cámaras trampa (Alta densidad)</li>
+                                <li>• Redes de niebla y Telemetría</li>
+                                <li>• Contención física y química</li>
+                                <li>• Trampas de camptura</li>
+                                <li>• Cetrería (Control de aves)</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg">
+                            <h5 class="font-bold mb-2">Idiomas</h5>
+                            <p class="text-sm">Español: Nativo</p>
+                            <p class="text-sm">Inglés Técnico: Funcional</p>
+                        </div>
+                         <div class="p-4 bg-gray-50 rounded-lg">
+                            <h5 class="font-bold mb-2">Licencia de conducir</h5>
+                            <p class="text-sm">A-Automivilista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Trabajo -->
+    <section id="galeria" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">Galería de Campo</h2>
+            <p class="text-gray-400">Evidencia visual de monitoreo, rescate y gestión ambiental en entornos industriales.</p>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <!-- Imagen 1: Monitoreo -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="monitoreoaves.jpg" alt="Monitoreo de aves" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Monitoreo Avifauna</p>
+                </div>
+            </div>
+            <!-- Imagen 2: Cámaras Trampa -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="camarastrampa.jpg" alt="Cámara trampa" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Gestión de Fototrampeo</p>
+                </div>
+            </div>
+            <!-- Imagen 3: Aeropuerto -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="operacionaeropuerto.jpg" alt="Operación aeropuerto" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Infraestructura Crítica</p>
+                </div>
+            </div>
+            <!-- Imagen 4: Manejo Fauna -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="rescatefauna.jpg" alt="Rescate de fauna" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Rescate y Reubicación</p>
+                </div>
+            </div>
+            <!-- Imagen 5: Paisajes Oaxaca -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="trabajocampo.jpg" alt="Trabajo campo" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Trabajo de Campo</p>
+                </div>
+            </div>
+            <!-- Imagen 6: Educación ambiental -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="ahuyentamiento.jpg" alt="Ahuyentamiento de fauna" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Ahuyentamiento de fauna</p>
+                </div>
+            </div>
+            <!-- Imagen 7: Análisis -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="controldefauna.jpg" alt="Control de fauna" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Control de Fauna</p>
+                </div>
+            </div>
+            <!-- Imagen 8: Eólicos -->
+            <div class="relative group overflow-hidden rounded-xl aspect-square bg-gray-800">
+                <img src="eolicos.jpg" alt="Parque eólico" class="gallery-img object-cover w-full h-full opacity-70 group-hover:opacity-100">
+                <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black w-full opacity-0 group-hover:opacity-100 transition">
+                    <p class="text-xs font-bold uppercase">Energías Renovables</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Instagram Minimalista -->
+    <section class="py-12 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex flex-col items-center">
+                <div class="flex items-center gap-3 mb-4 text-gray-500 uppercase tracking-widest text-sm font-bold">
+                    <i class="fab fa-instagram text-xl"></i>
+                    <span>Registro Visual</span>
+                </div>
+                <h3 class="text-xl text-gray-700 mb-6 italic">"Explorando la biodiversidad a través del lente"</h3>
+                <a href="https://www.instagram.com/daniiwildlife" target="_blank" class="flex items-center gap-3 border-2 border-gray-300 text-gray-700 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 hover:border-gray-400 transition-all">
+                    @daniiwildlife
+                    <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portafolio y Ciencia -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-12 text-center">Ciencia Ciudadana y Aportes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="https://ebird.org/profile/MTA4NDA0Ng" target="_blank" class="p-8 border rounded-2xl flex flex-col items-center text-center hover:bg-yellow-50 transition border-yellow-100">
+                    <i class="fas fa-dove text-4xl text-yellow-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">eBird</h4>
+                    <p class="text-sm text-gray-600">590 especies observadas y documentadas en el repositorio global de Cornell Lab.</p>
+                </a>
+                <a href="https://mexico.inaturalist.org/people/435119" target="_blank" class="p-8 border rounded-2xl flex flex-col items-center text-center hover:bg-green-50 transition border-green-100">
+                    <i class="fas fa-leaf text-4xl text-green-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">iNaturalist</h4>
+                    <p class="text-sm text-gray-600">Acervo de 2,090 especies y más de 20,122 registros biológicos.</p>
+                </a>
+                <a href="https://www.researchgate.net/profile/Carlos-Juarez-Santiago" target="_blank" class="p-8 border rounded-2xl flex flex-col items-center text-center hover:bg-blue-50 transition border-blue-100">
+                    <i class="fas fa-graduation-cap text-4xl text-blue-600 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">ResearchGate</h4>
+                    <p class="text-sm text-gray-600">Acceso a publicaciones académicas y aportes científicos en ecología marina.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start border-b border-gray-800 pb-12">
+                <div class="mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-4">¿Listo para colaborar?</h2>
+                    <p class="text-gray-400 mb-8 max-w-md">Disponible para proyectos de consultoría ambiental, monitoreo de fauna e infraestructura crítica.</p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <!-- Botón WhatsApp -->
+                        <a href="https://wa.me/529514069368" target="_blank" class="flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-bold transition">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            WhatsApp Directo
+                        </a>
+                        <!-- Botón Email -->
+                        <a href="mailto:vdharius@gmail.com" class="flex items-center justify-center gap-3 bg-gray-800 hover:bg-gray-700 text-white px-6 py-3 rounded-xl font-bold border border-gray-700 transition">
+                            <i class="fas fa-envelope text-xl"></i>
+                            Enviar Correo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/3">
+                    <div class="bg-gray-800/50 p-6 rounded-2xl border border-gray-700">
+                        <h4 class="font-bold mb-4 text-green-400">Información Profesional</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Ubicación</p>
+                                <p class="text-sm">Oaxaca, México</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Instagram Profesional</p>
+                                <a href="#" class="text-sm text-green-500 hover:underline">@daniiwildlife</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Carlos D. Juarez Santiago. Biólogo & Especialista en Fauna Silvestre.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animación simple para el navbar al hacer scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
